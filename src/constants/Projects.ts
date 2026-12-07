@@ -6,6 +6,7 @@ import pitchIoRelativePitchImg from "@/assets/projects/pitch-io-relative-pitch.w
 import pitchIoSandboxImg from "@/assets/projects/pitch-io-sandbox.webp";
 import smashRankerImg from "@/assets/projects/smash-ranker.webp";
 import smashRankerHomeImg from "@/assets/projects/smash-ranker-home.webp";
+import smashRankerRecapImg from "@/assets/projects/smash-ranker-recap.webp";
 import smashRankerTierImg from "@/assets/projects/smash-ranker-tier.webp";
 import taisenMuraImg from "@/assets/projects/taisen-mura.webp";
 import taisenMuraProfileImg from "@/assets/projects/taisen-mura-profile.webp";
@@ -33,6 +34,7 @@ const ENTRIES: readonly Entry[] = [
     stack: "React · TS · GraphQL",
     images: [
       { src: smashRankerImg, width: 1600, height: 1000 },
+      { src: smashRankerRecapImg, width: 1600, height: 1000 },
       { src: smashRankerTierImg, width: 1600, height: 1000 },
       { src: smashRankerHomeImg, width: 1600, height: 1000 },
     ],
@@ -45,6 +47,7 @@ const ENTRIES: readonly Entry[] = [
         tagline: "Custom graphics for Smash Bros. tournaments",
         alts: [
           "Smash Ranker editor showing a tournament top 8 graphic",
+          "Five Smash Recap slides: most-played character, set record, biggest upset, a globe of cities travelled, and the shareable cover",
           "Smash Ranker tier list maker with characters sorted into tiers",
           "Smash Ranker home screen listing its tools",
         ],
@@ -52,6 +55,8 @@ const ENTRIES: readonly Entry[] = [
         description: [
           "Smash Ranker is a one-stop site for making Smash Bros. graphics right in your browser: top 8 cards, tier lists, and prediction graphics!",
           "As a tournament organizer myself, this has been a passion project of mine for years and I'm excited to share it with the community!",
+          "The newest addition is Smash Recap: log in with start.gg and your year of tournaments plays back as a phone story, with your most-played characters, set record, biggest upset, rival, and a globe of everywhere you competed, ending on a magazine cover to share. It's been used over 9,000 times by players around the world!",
+          "I took Smash Recap from idea to launch on my own: design and development, promo images, marketing, usage tracking, and bug triage.",
           "For a top 8, just throw your tournament URL into the application and it'll pull the results from start.gg, Challonge, or Tonamel and fill in a graphic for you! Pick a template, then customize the colors, fonts, text, characters, and images, and export the finished design as a PNG, JPEG, or WEBP file.",
           "The tier list maker lets you drag the Ultimate or Melee roster into tiers, with several layouts, image styles, and color palettes to choose from. The predictions tool loads a tournament's entrants so you can drag them into your predicted order and share your picks.",
           "There's also a tournament recap that lays out your run set by set, and you can log in with start.gg to jump straight to your own tournaments.",
@@ -62,6 +67,7 @@ const ENTRIES: readonly Entry[] = [
         tagline: "スマブラ大会のグラフィックジェネレーター",
         alts: [
           "大会トップ8のグラフィックを表示した Smash Ranker のエディタ",
+          "Smash Recap のスライド 5 枚：最多使用キャラ、セット戦績、最大のアップセット、遠征先の地球儀、シェア用カバー",
           "キャラクターをランクごとに並べた Smash Ranker のティアリストメーカー",
           "ツールが並ぶ Smash Ranker のホーム画面",
         ],
@@ -69,6 +75,8 @@ const ENTRIES: readonly Entry[] = [
         description: [
           "Smash Ranker は、スマブラのグラフィックをブラウザだけで作れるサイトです。トップ8、ティアリスト、順位予想のグラフィックがここひとつで作れます！",
           "自分自身も大会を主催しているので、何年も温めてきた思い入れのあるプロジェクトです。コミュニティに届けられてうれしいです！",
+          "最新の追加機能は Smash Recap です。start.gg でログインすると、1 年間の大会成績がスマホのストーリー形式で再生されます。よく使ったキャラ、セット戦績、最大のアップセット、ライバル、遠征先を示す地球儀と続き、最後はシェア用の雑誌風カバーで締めくくり。世界中のプレイヤーに 9,000 回以上使われました！",
+          "Smash Recap は、企画から設計・開発、告知画像の制作、宣伝、利用状況の計測、不具合対応まで、すべて一人で担当しました。",
           "トップ8は、大会の URL を入れるだけで start.gg・Challonge・Tonamel から結果を取得してグラフィックを自動で埋めます。テンプレートを選んで、色・フォント・テキスト・キャラクター・画像を自由にカスタマイズし、完成したデザインは PNG・JPEG・WEBP で書き出せます。",
           "ティアリストメーカーでは、スマブラSP や DX のキャラクターをドラッグしてランク分けでき、レイアウト、画像スタイル、カラーパレットも選べます。順位予想ツールでは、大会の参加者を読み込んで予想順に並べ替え、自分の予想を共有できます。",
           "ほかにも、自分の戦績を 1 試合ずつ振り返れる大会リキャップがあり、start.gg でログインすれば自分の大会にすぐアクセスできます。",
