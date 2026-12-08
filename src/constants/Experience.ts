@@ -42,6 +42,7 @@ const EN: readonly Role[] = [
         highlights: [
           "Built the full web implementation, plus the backend change behind the attendee facepile.",
           "Fixed three ramp bugs in the same cycle, so the rollout was never blocked.",
+          "Ran the launch as an A/B test, watching exposures and metrics at each step of the ramp.",
         ],
       },
       {
@@ -53,7 +54,7 @@ const EN: readonly Role[] = [
           { value: "25M", label: "Weekly users on Nextdoor" },
         ],
         highlights: [
-          "Shipped to all users with a statistically significant lift in clicks.",
+          "A/B tested it, then shipped to all users with a statistically significant lift in clicks.",
           "Pushed ambiguities in the spec to one rule shared by web, iOS and Android.",
         ],
       },
@@ -254,6 +255,7 @@ const JA: readonly Role[] = [
         highlights: [
           "Web の実装をすべて担当し、参加者アバター表示のためのバックエンド改修も対応。",
           "段階ロールアウト中に見つかったバグ 3 件を同じサイクル内で修正し、リリースを止めずに完遂。",
+          "A/B テストとしてリリースし、公開範囲を広げるたびに露出数と指標を確認。",
         ],
       },
       {
@@ -265,7 +267,7 @@ const JA: readonly Role[] = [
           { value: "25M", label: "Nextdoor の WAU" },
         ],
         highlights: [
-          "クリック数の統計的に有意な向上を確認し、全ユーザーにリリース。",
+          "A/B テストでクリック数の統計的に有意な向上を確認し、全ユーザーにリリース。",
           "仕様のすり合わせを主導し、Web・iOS・Android で挙動を統一。",
         ],
       },
